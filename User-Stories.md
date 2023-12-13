@@ -58,6 +58,11 @@ Delete Messages
 * Other users should not be able to see any messages that I have deleted
 
 Servers
+
+View Servers
+* As a logged in user, I expect to see my list of available servers on the left-hand side
+
+Create Server
 * As a logged in user, when I’m on any page
 * I expect to click on a “+” button displayed above my profile picture
 * I expect a pop up menu to come up displaying the option to “Add a Workspace”
@@ -74,6 +79,24 @@ Next button
 
 Next button
 * What’s your team working on right now? Answer becomes hyphenated channel name
+
+Update
+Logged in as owner
+* I expect to click on my server's name in the top left
+* i expect to see a drop down menu with a Settings & Administration Tab
+* when I hover on the Settings & Administration tab I expect to see another drop down with a Edit workspace details tab
+* When I click Edit Workspace details I expect a modal to pop up
+
+Delete
+Logged in as the owner
+* I expect to click on my server's name in the top left
+* I expect to see a drop down menu with a Settings & Administration section
+* When hovering on Settings & Administration I expect to see another drop down menu containing
+* When I click on Workspace settings I expect to be brought to /admin/settings
+* In the list of settings I expect to see Delete workspace at the bottom of the list of settings
+* When I click the button I expect to be brought to a confirmation page
+* I expect the confirmation page to have a checkbox and a password confirmation
+* I expect the 'Yes, delete my workspace' button to be greyed out if I have not provided a my password and checked the box
 
 Submit button
 * Upon creation of server
