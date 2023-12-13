@@ -60,7 +60,8 @@ Delete Messages
 Servers
 
 View Servers
-* As a logged in user, I expect to see my list of available servers on the left-hand side
+* As a logged in user, I expect to see my list of available servers on the left-hand side,
+* When I click on the workspace icon for the workspace I'm in I expect to see a drop down menu with all of the other workspaces that I'm apart of
 
 Create Server
 * As a logged in user, when I’m on any page
@@ -86,6 +87,8 @@ Logged in as owner
 * i expect to see a drop down menu with a Settings & Administration Tab
 * when I hover on the Settings & Administration tab I expect to see another drop down with a Edit workspace details tab
 * When I click Edit Workspace details I expect a modal to pop up
+* I expect to see a input field asking what the new Workspace name should be
+* When enter a new name and click save I expect to see the server name updated
 
 Delete
 Logged in as the owner
