@@ -1,125 +1,124 @@
 Sign up
-As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-When I'm on the `/signup` page:
-I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-I would like the website to log me in upon successful completion of the sign-up form.
-So that I can seamlessly access the site's functionality
-When I enter invalid data on the sign-up form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data into.
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+* When I'm on the `/signup` page:
+* I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+* I would like the website to log me in upon successful completion of the sign-up form.
+* So that I can seamlessly access the site's functionality
+* When I enter invalid data on the sign-up form:
+* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+* So that I can try again without needing to refill forms I entered valid data into.
 
 Log in 
-As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-When I'm on the `/login` page:
-I would like to be able to enter my email and password on a clearly laid out form.
-I would like the website to log me in upon successful completion of the lob-up form.
-So that I can seamlessly access the site's functionality
-When I enter invalid data on the log-up form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data into.
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+* When I'm on the `/login` page:
+* I would like to be able to enter my email and password on a clearly laid out form.
+* I would like the website to log me in upon successful completion of the lob-up form.
+* So that I can seamlessly access the site's functionality
+* When I enter invalid data on the log-up form:
+* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+* So that I can try again without needing to refill forms I entered valid data into.
 
 Demo User
-
-As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-When I'm on either the `/signup` or `/login` pages:
-I can click on a Demo User button to log me in and allow me access as a normal user.
-So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+* When I'm on either the `/signup` or `/login` pages:
+* I can click on a Demo User button to log me in and allow me access as a normal user.
+* So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 Log Out
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* While on any page of the site:
+* I can log out of my account and be redirected to a page displaying recent FauxTweets.
+* So that I can easily log out to keep my information secure.
 
-As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
-So that I can easily log out to keep my information secure.
-
-
-
-Messages
 View Messages
-As a logged in user, I want to be able to view all messages in any channels I have access to
-When I’m on the /channels/:channelId page:
-I can view 25 messages in the channel starting with the most recent
-I can scroll up to view more messages (older)
+* As a logged in user, I want to be able to view all messages in any channels I have access to
+* When I’m on the /channels/:channelId page:
+* I can view 25 messages in the channel starting with the most recent
+* I can scroll up to view more messages (older)
 
 Create Messages
-As a logged in user, I want to be able to submit a message to any channel I have access to
-When I’m on the /channels/:channelId page:
-I have access to a large text box, with text styling buttons
-The textbox has placeholder text “Message :channelName”
-In the bottom right of the text box, there is a submit button to send my message to the channel
-So I can share a message with everyone in the channel
-I can see messages I submit immediately in the channel, appearing at the bottom as most recent
-Other users should also (immediately) be able to see any messages I’ve posted
+* As a logged in user, I want to be able to submit a message to any channel I have access to
+* When I’m on the /channels/:channelId page:
+* I have access to a large text box, with text styling buttons
+* The textbox has placeholder text “Message :channelName”
+* In the bottom right of the text box, there is a submit button to send my message to the channel
+* So I can share a message with everyone in the channel
+* I can see messages I submit immediately in the channel, appearing at the bottom as most recent
+* Other users should also (immediately) be able to see any messages I’ve posted
 
 Delete Messages
-As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
-When I’m on the /channels/:channelId page
-Any messages that I have sent will have an X icon as part of the tooltip when hovered over
-When I hover over the X icon, a secondary tooltip will appear with the message of “Delete”
-When I click the X icon, a modal pops up prompting me whether I’m sure I want to delete the message
-When I select yes, the modal closes and immediately the message is deleted from the channel
-So I can 
-When I select no, the modal closes and the message remains unchanged
-Other users should not be able to see any messages that I have deleted
-
+* As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
+* When I’m on the /channels/:channelId page
+* Any messages that I have sent will have an X icon as part of the tooltip when hovered over
+* When I hover over the X icon, a secondary tooltip will appear with the message of “Delete”
+* When I click the X icon, a modal pops up prompting me whether I’m sure I want to delete the message
+* When I select yes, the modal closes and immediately the message is deleted from the channel
+* So I can 
+* When I select no, the modal closes and the message remains unchanged
+* Other users should not be able to see any messages that I have deleted
 
 Servers
-As a logged in user, when I’m on any page
-I expect to click on a “+” button displayed above my profile picture
-I expect a pop up menu to come up displaying the option to “Add a Workspace”
-I expect a modal to pop up with the option “Create a new workspace”
-When I click on Create a new workspace
-I expect to be brought to a 4 page forum (one page per question) asking the following 
-What’s the name of your company or team
-Next button
-What’s your name? (preload username) & optional profile pic upload
-Next button
-Who else is on the (company name) team? With a textarea allowing for multiple emails -> skip this step button which elicits a confirmation modal
-Next button
-What’s your team working on right now? Answer becomes hyphenated channel name
-Submit button
-Upon creation of server
-I expect to be brought to my main channel /main/:mainChannelId
-I expect sidebar to be populated with server information
+* As a logged in user, when I’m on any page
+* I expect to click on a “+” button displayed above my profile picture
+* I expect a pop up menu to come up displaying the option to “Add a Workspace”
+* I expect a modal to pop up with the option “Create a new workspace”
+* When I click on Create a new workspace
+* I expect to be brought to a 4 page forum (one page per question) asking the following 
+* What’s the name of your company or team
 
-Channels
+Next button
+* What’s your name? (preload username) & optional profile pic upload
+
+Next button
+* Who else is on the (company name) team? With a textarea allowing for multiple emails -> skip this step button which elicits a confirmation modal
+
+Next button
+* What’s your team working on right now? Answer becomes hyphenated channel name
+
+Submit button
+* Upon creation of server
+* I expect to be brought to my main channel /main/:mainChannelId
+* I expect sidebar to be populated with server information
+
 Viewing All Channels
-As a logged-in user, I want to be able to view all public channels.
-When I'm on the /main page:
-I can view all the public channels.
-So that I can see a list of all public channels and upon clicking a channel, the browser will navigate to the details of that channel.
+* As a logged-in user, I want to be able to view all public channels.
+* When I'm on the /main page:
+* I can view all the public channels.
+* So that I can see a list of all public channels and upon clicking a channel, the browser will navigate to the details of that channel.
+
 Create Channels
-As a server owner, I want to be able to create new channels in the server I own.
-When I'm on the /main page:
-I can create a new channel
-So that I can make a new channel with name and description specified, and add members to it.
-Update Channels
-As a server owner, I want to be able to update the channels that I created.
-When I'm on the /channels/:channelId page:
-I can update the channel
-So that I can update channel information, and manage the members of this channel.
+* As a server owner, I want to be able to create new channels in the server I own.
+* When I'm on the /main page:
+* I can create a new channel
+* So that I can make a new channel with name and description specified, and add members to it.
+* Update Channels
+* As a server owner, I want to be able to update the channels that I created.
+* When I'm on the /channels/:channelId page:
+* I can update the channel
+* So that I can update channel information, and manage the members of this channel.
 
 Delete Channels
-As a server owner, I want to be able to delete the channels that I created.
-When I'm on the /channels/:channelId page:
-I can delete the channel
-So that I can delete the channel that I don’t need anymore.
+* As a server owner, I want to be able to delete the channels that I created.
+* When I'm on the /channels/:channelId page:
+* I can delete the channel
+* So that I can delete the channel that I don’t need anymore.
 
-Reactions
 Create Reactions
-As a logged in user, I want to be able to post new reactions on any Message I am able to view
-When I’m on the /channels/:channelId page:
-I can hover over a Message and select “Add reaction…” to select from a popup list of Emojis and add a new Reaction
-I can click an “Add reaction…” image populated to the right of all other Reactions on a particular message to select from a popup list of Emojis and add a new Reaction
-I can click on a Message’s Reaction that I have not added to increase the total amount of that specific Reaction to the Message
-So that I can express myself with my friends and colleagues
+* As a logged in user, I want to be able to post new reactions on any Message I am able to view
+* When I’m on the /channels/:channelId page:
+* I can hover over a Message and select “Add reaction…” to select from a popup list of Emojis and add a new Reaction
+* I can click an “Add reaction…” image populated to the right of all other Reactions on a particular message to select from a popup list of Emojis and add a new Reaction
+* I can click on a Message’s Reaction that I have not added to increase the total amount of that specific Reaction to the Message
+* So that I can express myself with my friends and colleagues
+
 Viewing Reactions
-As a logged in user, I want to be able to view a sum of each Reaction on any given Message as well as a detailed list of each User that contributed a Reaction
-When I’m on the /channels/:channelId page:
-I can hover my cursor over a Reaction that has already been added to a Message
-So that I can view and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Messages.
+* As a logged in user, I want to be able to view a sum of each Reaction on any given Message as well as a detailed list of each User that contributed a Reaction
+* When I’m on the /channels/:channelId page:
+* I can hover my cursor over a Reaction that has already been added to a Message
+* So that I can view and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Messages.
+
 Deleting Reactions
-As a logged in user, I want to be able to remove my Reactions by clicking on the Reaction anywhere that Reaction on a Message appears.
-When I’m on the /channels/:channelId page:
-I can click on a Reaction I have previously added to a Message
-So that when I realize I don’t like how I publicly reacted to something, I can easily remove it.
+* As a logged in user, I want to be able to remove my Reactions by clicking on the Reaction anywhere that Reaction on a Message appears.
+* When I’m on the /channels/:channelId page:
+* I can click on a Reaction I have previously added to a Message
+* So that when I realize I don’t like how I publicly reacted to something, I can easily remove it.
