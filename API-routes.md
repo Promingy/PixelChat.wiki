@@ -214,6 +214,34 @@ user's information.
       }
     ```
 
+* Error response: Email already in use
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "email": [
+        "Email address is already in use."
+      ]
+    }
+    ```
+
+* Error response: Username already in use
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "username": [
+        "Username is already in use."
+      ]
+    }
+    ```
+
 * Error response: Body validation errors
   * Status Code: 401
   * Headers:
