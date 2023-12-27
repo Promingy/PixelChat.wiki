@@ -48,7 +48,6 @@ information.
             "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg"
         }
       }
-    }
     ```
 
 * Error Response: Invalid credentials
