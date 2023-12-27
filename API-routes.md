@@ -98,3 +98,21 @@ information.
     }
     ```
 
+### Log Out a User
+
+Logs out a current user with valid credentials and returns a logout message
+
+* Request
+  * Method: GET
+  * URL: /api/auth/logout
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+    ```json
+    {
+      "message": "User logged out"
+    }
+    ```
+
