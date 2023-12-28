@@ -531,3 +531,8 @@ Returns all the servers.
       }
     }
   ```
+
+### Get all server info
+
+Grabs all Server data, all of channels for the server, the first 15 messages for each of the channels, and all of the reactions for each message
+
