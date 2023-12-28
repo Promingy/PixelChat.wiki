@@ -690,6 +690,37 @@ Grabs all Server data, all of channels for the server, the first 15 messages for
     }
     ```
 
+### Create a server
+
+Creates a server and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/servers
+  * Body: 
+    ```json
+    {
+    "name": "Postman",
+    "image_url": "https://www.britannica.com/explore/100women/wp-content/uploads/sites/3/2020/03/walker-hero-scaled.jpg",
+    "description": "Postman description"
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+    "id": 4,
+    "owner_id": 1,
+    "name": "Postman",
+    "image_url": "https://www.britannica.com/explore/100women/wp-content/uploads/sites/3/2020/03/walker-hero-scaled.jpg",
+    "description": "Postman description"
+    }
+    ```
+
 ### Delete a server 
 
 Deletes a server and returns a response
