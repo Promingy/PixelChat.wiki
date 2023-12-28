@@ -721,6 +721,22 @@ Creates a server and returns a response
     }
     ```
 
+* Error Response: Body Validation Errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "name": [
+          "This field is required."
+        ]
+      }
+    }
+    ```
+
 ### Delete a server 
 
 Deletes a server and returns a response
