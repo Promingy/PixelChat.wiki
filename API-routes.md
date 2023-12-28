@@ -501,6 +501,6 @@ Query for a user by id and returns that user in a dictionary.
             "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg"
         }
       }
-    
+    ```
 
 ## SERVERS
