@@ -675,7 +675,7 @@ Grabs all Server data, all of channels for the server, the first 15 messages for
             "username": "Kirby"
         }
     ]
-}
+  }
 ```
 
 * Error Response: Invalid server
