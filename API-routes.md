@@ -778,3 +778,41 @@ Removes a user from a server and returns a response
     }
     ```
 
+## CHANNELS
+
+### Get messages in channel
+
+Get the next 15 messages in a designated channel
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/channels/:channelid
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "description": "A friendly place to introduce youself to other server members!",
+    "id": 3,
+    "messages": [
+        {
+            "body": "Hello everyone! I just navigated through the Undertale Underground. Ready for some lighthearted gaming discussions. 💙",
+            "channel_id": 3,
+            "created_at": "Thu, 05 Jan 2023 12:54:18 GMT",
+            "id": 40,
+            "pinned": false,
+            "reactions": [],
+            "user_id": 8
+        }
+    ],
+    "name": "general",
+    "owner_id": 2,
+    "server_id": 2,
+    "topic": "Introduce yourself!"
+    }
+    ```
