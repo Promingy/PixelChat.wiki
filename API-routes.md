@@ -536,3 +536,144 @@ Returns all the servers.
 
 Grabs all Server data, all of channels for the server, the first 15 messages for each of the channels, and all of the reactions for each message
 
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/servers/:serverid
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+    {
+    "channels": [
+        {
+            "description": "Channel description",
+            "id": 13,
+            "messages": [
+                {
+                    "body": "Poyo!\n",
+                    "channel_id": 13,
+                    "created_at": "Wed, 27 Dec 2023 13:27:23 GMT",
+                    "id": 69,
+                    "pinned": false,
+                    "reactions": [],
+                    "user_id": 6
+                },
+                {
+                    "body": "Salutations!\n",
+                    "channel_id": 13,
+                    "created_at": "Wed, 27 Dec 2023 13:26:38 GMT",
+                    "id": 68,
+                    "pinned": false,
+                    "reactions": [],
+                    "user_id": 2
+                },
+                {
+                    "body": "Welcome to the Batcave!\n",
+                    "channel_id": 13,
+                    "created_at": "Wed, 27 Dec 2023 13:26:08 GMT",
+                    "id": 67,
+                    "pinned": false,
+                    "reactions": [],
+                    "user_id": 1
+                }
+            ],
+            "name": "Batcave",
+            "owner_id": 1,
+            "server_id": 3,
+            "topic": null
+        }
+    ],
+    "description": "Add a description",
+    "id": 3,
+    "image_url": "http://pixel-chat-image-bucket.s3.amazonaws.com/715528522cbd42eba91e6a8ad2734087.jpg",
+    "name": "Test",
+    "owner_id": 1,
+    "users": [
+        {
+            "bio": "Hey there! I'm Demo-lition, your go-to adventurer in this digital realm. Armed with a keyboard and a knack for smashing bugs, I'm here to explore and ensure a seamless user experience on this fantastic website!",
+            "email": "demo@aa.io",
+            "first_name": "Demo",
+            "id": 1,
+            "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/demo_user.jpeg",
+            "last_name": "Lition",
+            "location": "Brooklyn",
+            "servers": {
+                "2": {
+                    "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us! It's the server where Sonic tries to outrun Fortnite dancers, and Geralt of Rivia debates the best potion recipes with Cooking Mama. Join our cosmic carnival where the quests are epic, the banter is legendary, and the respawn points are like mushrooms - they keep popping up when you least expect them. Get ready for a Unity Universe experience that's out of this world and into the realm of hilarity!",
+                    "id": 2,
+                    "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg",
+                    "name": "Unity Universe",
+                    "owner_id": 2
+                },
+                "3": {
+                    "description": "Add a description",
+                    "id": 3,
+                    "image_url": "http://pixel-chat-image-bucket.s3.amazonaws.com/715528522cbd42eba91e6a8ad2734087.jpg",
+                    "name": "Test",
+                    "owner_id": 1
+                }
+            },
+            "theme": "default",
+            "username": "Demo"
+        },
+        {
+            "bio": "Hello! I'm Zelda, your royal companion in the digital realm. Navigating Hyrule and this website with a touch of elegance, I'm here to make your online adventure legendary!",
+            "email": "zelda@aa.io",
+            "first_name": "Princess",
+            "id": 2,
+            "image_url": "https://www.thefandomentals.com/wp-content/uploads/2017/07/breath-of-the-wild-zelda-featured.jpg",
+            "last_name": "Zelda",
+            "location": "Hyrule",
+            "servers": {
+                "2": {
+                    "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us! It's the server where Sonic tries to outrun Fortnite dancers, and Geralt of Rivia debates the best potion recipes with Cooking Mama. Join our cosmic carnival where the quests are epic, the banter is legendary, and the respawn points are like mushrooms - they keep popping up when you least expect them. Get ready for a Unity Universe experience that's out of this world and into the realm of hilarity!",
+                    "id": 2,
+                    "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg",
+                    "name": "Unity Universe",
+                    "owner_id": 2
+                },
+                "3": {
+                    "description": "Add a description",
+                    "id": 3,
+                    "image_url": "http://pixel-chat-image-bucket.s3.amazonaws.com/715528522cbd42eba91e6a8ad2734087.jpg",
+                    "name": "Test",
+                    "owner_id": 1
+                }
+            },
+            "theme": "default",
+            "username": "Zelda"
+        },
+        {
+            "bio": "Hi, Kirby Dreamstar, pink puffball appetite! Inhaling enemies, stealing powers – float through digital dreamland!",
+            "email": "kirby@aa.io",
+            "first_name": "Kirby",
+            "id": 6,
+            "image_url": "https://files.cults3d.com/uploaders/22884090/illustration-file/b9323e03-4ad2-462c-88f3-e51c86250a58/Kirby-bored.jpg",
+            "last_name": "Dreamstar",
+            "location": "Dream Land",
+            "servers": {
+                "2": {
+                    "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us! It's the server where Sonic tries to outrun Fortnite dancers, and Geralt of Rivia debates the best potion recipes with Cooking Mama. Join our cosmic carnival where the quests are epic, the banter is legendary, and the respawn points are like mushrooms - they keep popping up when you least expect them. Get ready for a Unity Universe experience that's out of this world and into the realm of hilarity!",
+                    "id": 2,
+                    "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg",
+                    "name": "Unity Universe",
+                    "owner_id": 2
+                },
+                "3": {
+                    "description": "Add a description",
+                    "id": 3,
+                    "image_url": "http://pixel-chat-image-bucket.s3.amazonaws.com/715528522cbd42eba91e6a8ad2734087.jpg",
+                    "name": "Test",
+                    "owner_id": 1
+                }
+            },
+            "theme": "default",
+            "username": "Kirby"
+        }
+    ]
+}
+  ```
