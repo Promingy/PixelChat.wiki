@@ -676,7 +676,7 @@ Grabs all Server data, all of channels for the server, the first 15 messages for
         }
     ]
   }
-```
+  ```
 
 * Error Response: Invalid server
   * Status Code: 404
