@@ -816,3 +816,15 @@ Get the next 15 messages in a designated channel
     "topic": "Introduce yourself!"
     }
     ```
+
+* Error Response: Invalid channel
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Channel Not Found"
+    }
+    ```
