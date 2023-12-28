@@ -737,6 +737,53 @@ Creates a server and returns a response
     }
     ```
 
+### Edit a server
+
+Edit a server and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/servers/:serverid
+  * Body: 
+    ```json
+    {
+    "name": "Postman Edit",
+    "image_url": "https://leverageedu.com/blog/wp-content/uploads/2021/02/Alice-Walker-2320x3093.jpeg",
+    "description": "Postman edit description"
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+    "id": 4,
+    "owner_id": 1,
+    "name": "Postman Edit",
+    "image_url": "https://leverageedu.com/blog/wp-content/uploads/2021/02/Alice-Walker-2320x3093.jpeg",
+    "description": "Postman edit description",
+    "channels": [],
+    "users": []
+    }
+    ```
+
+* Error Response: Unauthorized user
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
+
 ### Delete a server 
 
 Deletes a server and returns a response
