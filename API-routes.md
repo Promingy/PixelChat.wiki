@@ -749,3 +749,32 @@ Removes a user from a server and returns a response
     "owner_id": 1
     }
     ```
+
+* Error Response: Invalid user
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "User could not be found"
+      }
+    }
+    ```
+
+* Error Response: Invalid server
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Server could not be found"
+      }
+    }
+    ```
+
