@@ -522,23 +522,12 @@ Returns all the servers.
   * Body:
     ```json
     {
-      "user": {
-        "id": 1,
-        "first_name": "John",
-        "last_name": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith",
-        "bio": "Hey there! I'm John Smith, your go-to adventurer in this digital realm!",
-        "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/demo_user.jpeg",
-        "location": "Brooklyn",
-        "theme": "default",
-        "servers":
-          1: {
-            "id": 1,
-            "owner_id": 1,
-            "name": "Unity Universe",
-            "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us!",
-            "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg"
-        }
+    "2": {
+      "id": 2,
+      "owner_id": 2,
+      "name": "Unity Universe",
+      "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us!",
+      "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg"
       }
+    }
   ```
