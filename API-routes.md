@@ -521,20 +521,24 @@ Returns all the servers.
     * Content-Type: application/json
   * Body:
     ```json
-   {
-    "2": {
-        "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us! It's the server where Sonic tries to outrun Fortnite dancers, and Geralt of Rivia debates the best potion recipes with Cooking Mama. Join our cosmic carnival where the quests are epic, the banter is legendary, and the respawn points are like mushrooms - they keep popping up when you least expect them. Get ready for a Unity Universe experience that's out of this world and into the realm of hilarity!",
-        "id": 2,
-        "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg",
-        "name": "Unity Universe",
-        "owner_id": 2
-    },
-    "3": {
-        "description": "",
-        "id": 3,
-        "image_url": "http://pixel-chat-image-bucket.s3.amazonaws.com/715528522cbd42eba91e6a8ad2734087.jpg",
-        "name": "Test",
-        "owner_id": 1
-    }
-}
-    ```
+    {
+      "user": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "john.smith@gmail.com",
+        "username": "JohnSmith",
+        "bio": "Hey there! I'm John Smith, your go-to adventurer in this digital realm!",
+        "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/demo_user.jpeg",
+        "location": "Brooklyn",
+        "theme": "default",
+        "servers":
+          1: {
+            "id": 1,
+            "owner_id": 1,
+            "name": "Unity Universe",
+            "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us!",
+            "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg"
+        }
+      }
+  ```
