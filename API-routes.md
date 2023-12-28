@@ -689,3 +689,38 @@ Grabs all Server data, all of channels for the server, the first 15 messages for
       "message": "Server Not Found"
     }
     ```
+
+### Delete a server 
+
+Deletes a server and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/servers/:serverid
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* Error Response: Invalid server/unauthorized user
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
