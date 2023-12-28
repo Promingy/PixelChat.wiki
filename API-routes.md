@@ -724,3 +724,28 @@ Deletes a server and returns a response
       }
     }
     ```
+
+### Remove user from server
+
+Removes a user from a server and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/servers/:serverid/users/:userid
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "description": "Add a description",
+    "id": 3,
+    "image_url": "http://pixel-chat-image-bucket.s3.amazonaws.com/715528522cbd42eba91e6a8ad2734087.jpg",
+    "name": "Test",
+    "owner_id": 1
+    }
+    ```
