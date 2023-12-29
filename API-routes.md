@@ -852,7 +852,7 @@ Add a user to a server and returns a response
     ```
 
 * Error Response: Body Validation Errors
-  * Status Code: 200
+  * Status Code: 401
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -893,7 +893,7 @@ Removes a user from a server and returns a response
     ```
 
 * Error Response: Invalid user
-  * Status Code: 200
+  * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -907,7 +907,7 @@ Removes a user from a server and returns a response
     ```
 
 * Error Response: Invalid server
-  * Status Code: 200
+  * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1280,7 +1280,7 @@ Creates a reaction and returns a response
     ```
 
 * Error Response: Invalid message
-  * Status Code: 200
+  * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
