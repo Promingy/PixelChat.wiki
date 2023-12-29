@@ -970,3 +970,12 @@ Get the next 15 messages in a designated channel
       "message": "Channel Not Found"
     }
     ```
+
+### Create a channel
+
+Create a channel and return a response
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/servers/:serverid/channels
