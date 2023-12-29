@@ -1160,3 +1160,52 @@ Create a new message for a channel and return a response
       }
     }
     ```
+
+### Pin message in a channel
+
+Pin a message in a channel and return a response
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/messages/:messageid
+  * Body:
+
+    ```json
+    {
+    "body": "Test message",
+    "pinned": true
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    
+    ```json
+    {
+    "id": 70,
+    "user_id": 1,
+    "channel_id": 4,
+    "body": "Test message",
+    "pinned": true,
+    "created_at": "Thu, 28 Dec 2023 13:53:42 GMT",
+    "reactions": []
+    }
+    ```
+
+* Error Response: Invalid user
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
