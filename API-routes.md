@@ -851,6 +851,22 @@ Add a user to a server and returns a response
     }
     ```
 
+* Error Response: Body Validation Errors
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "id": [
+          "This field is required."
+        ]
+      }
+    }
+    ```
+
 ### Remove user from server
 
 Removes a user from a server and returns a response
