@@ -1021,3 +1021,39 @@ Create a channel and return a response
       }
     }
     ```
+
+### Update a channel by ID
+
+Updates a channel and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/channels/:channelid
+  * Body:
+
+    ```json
+    {
+    "name": "Test Edit Channel",
+    "description": "test edit description",
+    "topic": "test edit topic"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    
+    ```json
+    {
+    "id": 22,
+    "owner_id": 1,
+    "server_id": 3,
+    "name": "Test Edit Channel",
+    "description": "test edit description",
+    "topic": "test edit topic",
+    "messages": []
+    }
+    ```
