@@ -1107,3 +1107,56 @@ Deletes a channel and returns a response
       }
     }
     ```
+
+## MESSAGES
+
+### Create a new message for a channel
+
+Create a new message for a channel and return a response
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/channels/:channelid/messages
+  * Body:
+
+    ```json
+    {
+    "body": "Test message",
+    "pinned": false
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    
+    ```json
+    {
+    "id": 70,
+    "user_id": 1,
+    "channel_id": 4,
+    "body": "Test message",
+    "pinned": false,
+    "created_at": "Thu, 28 Dec 2023 13:53:42 GMT",
+    "reactions": []
+    }
+    ```
+
+* Error Response: Body Validation Errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "body": [
+          "This field is required."
+        ]
+      }
+    }
+    ```
