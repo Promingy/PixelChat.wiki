@@ -1244,3 +1244,102 @@ Deletes a message and returns a response
       }
     }
     ```
+
+## REACTIONS
+
+### Create a reaction
+
+Creates a reaction and returns a response
+
+* Request
+  * Method: POST
+  * URL: /api/messages/:messageid/reactions
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "emoji": "😊"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 55,
+      "user_id": 2,
+      "message_id": 70,
+      "emoji": "😊"
+    }
+    ```
+
+* Error Response: Invalid message
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Message does not exist"
+      }
+    }
+    ```
+
+* Error Response: Body Validation Errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "emoji": [
+          "This field is required."
+        ]
+      }
+    }
+    ```
+
+### Delete a reaction
+
+Deletes a reaction and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/reactions/:reactionid
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* Error Response: Invalid user
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
