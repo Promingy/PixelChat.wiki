@@ -1005,3 +1005,19 @@ Create a channel and return a response
     "topic": "test topic"
     }
     ```
+
+* Error Response: Body Validation Errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "name": [
+          "This field is required."
+        ]
+      }
+    }
+    ```
