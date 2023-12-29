@@ -1076,3 +1076,34 @@ Updates a channel and returns a response
 
 Deletes a channel and returns a response
 
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/channels/:channelid
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    
+    ```json
+    {
+    "message": "Successfully deleted"
+    }
+    ```
+
+* Error Response: Invalid user
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
