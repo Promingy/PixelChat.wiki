@@ -1057,3 +1057,22 @@ Updates a channel and returns a response
     "messages": []
     }
     ```
+
+* Error Response: Invalid user
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
+
+### Delete a channel
+
+Deletes a channel and returns a response
+
