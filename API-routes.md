@@ -1209,3 +1209,38 @@ Pin a message in a channel and return a response
       }
     }
     ```
+
+### Delete a message
+
+Deletes a message and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/messages/:messageid
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* Error Response: Invalid user
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "message": "Unauthorized"
+      }
+    }
+    ```
