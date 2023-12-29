@@ -819,6 +819,38 @@ Deletes a server and returns a response
     }
     ```
 
+### Add user to server
+
+Add a user to a server and returns a response
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/servers/:serverid/users/add
+* Body:
+
+    ```json
+    {
+      "id": 9
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "id": 2,
+    "owner_id": 2,
+    "name": "Unity Universe",
+    "description": "Welcome to Unity Universe, the intergalactic gaming fiesta where even the aliens can't resist a round of Among Us!",
+    "image_url": "https://pixel-chat-image-bucket.s3.us-west-1.amazonaws.com/Default_Server_Image.svg",
+    }
+    ```
+
 ### Remove user from server
 
 Removes a user from a server and returns a response
