@@ -979,3 +979,29 @@ Create a channel and return a response
 * Request
   * Method: POST
   * URL: /api/servers/:serverid/channels
+  * Body:
+
+    ```json
+    {
+    "name": "Test Channel",
+    "description": "test description",
+    "topic": "test topic"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    
+    ```json
+    {
+    "id": 22,
+    "owner_id": 1,
+    "server_id": 3,
+    "name": "Test Channel",
+    "description": "test description",
+    "topic": "test topic"
+    }
+    ```
