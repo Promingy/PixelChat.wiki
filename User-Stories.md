@@ -1,4 +1,6 @@
-Sign up
+## User Authorization/Authentication
+
+### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 * When I'm on the `/signup` page:
 * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
@@ -8,7 +10,7 @@ Sign up
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 * So that I can try again without needing to refill forms I entered valid data into.
 
-Log in 
+### Log in 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the `/login` page:
 * I would like to be able to enter my email and password on a clearly laid out form.
@@ -18,25 +20,27 @@ Log in
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 * So that I can try again without needing to refill forms I entered valid data into.
 
-Demo User
+### Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
 * When I'm on either the `/signup` or `/login` pages:
 * I can click on a Demo User button to log me in and allow me access as a normal user.
 * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-Log Out
+### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 * While on any page of the site:
 * I can log out of my account and be redirected to a page displaying recent FauxTweets.
 * So that I can easily log out to keep my information secure.
 
-View Messages
+## Messages
+
+### View Messages
 * As a logged in user, I want to be able to view all messages in any channels I have access to
 * When I’m on the /channels/:channelId page:
 * I can view 25 messages in the channel starting with the most recent
 * I can scroll up to view more messages (older)
 
-Create Messages
+### Create Messages
 * As a logged in user, I want to be able to submit a message to any channel I have access to
 * When I’m on the /channels/:channelId page:
 * I have access to a large text box, with text styling buttons
@@ -46,7 +50,7 @@ Create Messages
 * I can see messages I submit immediately in the channel, appearing at the bottom as most recent
 * Other users should also (immediately) be able to see any messages I’ve posted
 
-Delete Messages
+### Delete Messages
 * As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
 * When I’m on the /channels/:channelId page
 * Any messages that I have sent will have an X icon as part of the tooltip when hovered over
@@ -57,13 +61,13 @@ Delete Messages
 * When I select no, the modal closes and the message remains unchanged
 * Other users should not be able to see any messages that I have deleted
 
-Servers
+## Servers
 
-View Servers
+### View Servers
 * As a logged in user, I expect to see my list of available servers on the left-hand side,
 * When I click on the workspace icon for the workspace I'm in I expect to see a drop down menu with all of the other workspaces that I'm apart of
 
-Create Server
+### Create Server
 * As a logged in user, when I’m on any page
 * I expect to click on a “+” button displayed above my profile picture
 * I expect a pop up menu to come up displaying the option to “Add a Workspace”
@@ -81,7 +85,7 @@ Next button
 Next button
 * What’s your team working on right now? Answer becomes hyphenated channel name
 
-Update
+### Update
 Logged in as owner
 * I expect to click on my server's name in the top left
 * i expect to see a drop down menu with a Settings & Administration Tab
@@ -90,7 +94,7 @@ Logged in as owner
 * I expect to see a input field asking what the new Workspace name should be
 * When enter a new name and click save I expect to see the server name updated
 
-Delete
+### Delete
 Logged in as the owner
 * I expect to click on my server's name in the top left
 * I expect to see a drop down menu with a Settings & Administration section
@@ -106,13 +110,15 @@ Submit button
 * I expect to be brought to my main channel /main/:mainChannelId
 * I expect sidebar to be populated with server information
 
-Viewing All Channels
+## Channels
+
+### Viewing All Channels
 * As a logged-in user, I want to be able to view all public channels.
 * When I'm on the /main page:
 * I can view all the public channels.
 * So that I can see a list of all public channels and upon clicking a channel, the browser will navigate to the details of that channel.
 
-Create Channels
+### Create Channels
 * As a server owner, I want to be able to create new channels in the server I own.
 * When I'm on the /main page:
 * I can create a new channel
@@ -123,13 +129,15 @@ Create Channels
 * I can update the channel
 * So that I can update channel information, and manage the members of this channel.
 
-Delete Channels
+### Delete Channels
 * As a server owner, I want to be able to delete the channels that I created.
 * When I'm on the /channels/:channelId page:
 * I can delete the channel
 * So that I can delete the channel that I don’t need anymore.
 
-Create Reactions
+## Reactions
+
+### Create Reactions
 * As a logged in user, I want to be able to post new reactions on any Message I am able to view
 * When I’m on the /channels/:channelId page:
 * I can hover over a Message and select “Add reaction…” to select from a popup list of Emojis and add a new Reaction
@@ -137,13 +145,13 @@ Create Reactions
 * I can click on a Message’s Reaction that I have not added to increase the total amount of that specific Reaction to the Message
 * So that I can express myself with my friends and colleagues
 
-Viewing Reactions
+### Viewing Reactions
 * As a logged in user, I want to be able to view a sum of each Reaction on any given Message as well as a detailed list of each User that contributed a Reaction
 * When I’m on the /channels/:channelId page:
 * I can hover my cursor over a Reaction that has already been added to a Message
 * So that I can view and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Messages.
 
-Deleting Reactions
+### Deleting Reactions
 * As a logged in user, I want to be able to remove my Reactions by clicking on the Reaction anywhere that Reaction on a Message appears.
 * When I’m on the /channels/:channelId page:
 * I can click on a Reaction I have previously added to a Message
