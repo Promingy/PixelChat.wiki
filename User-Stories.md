@@ -2,8 +2,8 @@
 
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* When I'm on the `/signup` page:
-  * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+* When I'm on the `/signup` page or when I click on the "Create An Account" Button on the Landing Page:
+  * I would like to be able to enter my email, username, first name, last name, preferred password and (optionally) location, bio, and profile picture on a clearly laid out form.
   * I would like the website to log me in upon successful completion of the sign-up form.
     * So that I can seamlessly access the site's functionality
 * When I enter invalid data on the sign-up form:
