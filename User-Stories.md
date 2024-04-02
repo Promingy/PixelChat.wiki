@@ -44,13 +44,13 @@
 
 ### Create Messages
 * As a logged in user, I want to be able to submit a message to any channel I have access to
-* When I’m on the /channels/:channelId page:
-* I have access to a large text box, with text styling buttons
-* The textbox has placeholder text “Message :channelName”
-* In the bottom right of the text box, there is a submit button to send my message to the channel
-* So I can share a message with everyone in the channel
-* I can see messages I submit immediately in the channel, appearing at the bottom as most recent
-* Other users should also (immediately) be able to see any messages I’ve posted
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
+  * I have access to a large text box, with text styling buttons
+    * The textbox has placeholder text “Message :channelName”
+    * In the bottom right of the text box, there is a submit button to send my message to the channel
+      * So I can share a message with everyone in the channel
+  * I can see messages I submit immediately in the channel, appearing at the bottom as most recent
+  * Other users should also (immediately) be able to see any messages I’ve posted
 
 ### Delete Messages
 * As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
