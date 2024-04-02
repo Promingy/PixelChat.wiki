@@ -36,9 +36,11 @@
 
 ### View Messages
 * As a logged in user, I want to be able to view all messages in any channels I have access to
-* When I’m on the /main/servers/:serverId/channels/:channelId page:
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
   * I can view 25 messages in the channel starting with the most recent
+    * (placeholder)
   * I can scroll up to view more messages (older)
+    * (placeholder)
 
 ### Create Messages
 * As a logged in user, I want to be able to submit a message to any channel I have access to
