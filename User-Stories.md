@@ -28,9 +28,9 @@
 
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-* While on any page of the site:
-* I can log out of my account and be redirected to a page displaying recent FauxTweets.
-* So that I can easily log out to keep my information secure.
+* By clicking on the "Change" link on the top of the `/landing' page or by clicking the user profile pic and then the Log out button at the bottom of the `/main/servers/:serverId page's Outer Navbar :
+  * I can log out of my account and be redirected to the `/` page.
+    * So that I can easily log out to keep my information secure.
 
 ## Messages
 
