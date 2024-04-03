@@ -36,13 +36,15 @@
 
 ### View Servers
 * As a logged in user, I want to be able to view all servers I have access to
-* When I'm on the `/landing`, `/join-server`, `/login` pages, the `/main/servers/:serverId` page's Outer Navbar, or by clicking on the "Join a Server" button on the `/landing` page:
+* When I'm on the `/landing`, `/join-server`, or `/login` pages; the `/main/servers/:serverId` page's Outer Navbar; when I click on the "+" button displayed above my profile picture in the `/main/servers/:serverId` page's Outer Navbar and click "Join a Server"; or when I click on the "Join a Server" button on the `/landing` page:
   * I expect to see my list of available servers
 * When I click on the server name button at the top of the `/main/servers/:serverId` page's Inner Navbar:
   * I expect to see the server name, server description, and server image of the server I'm in
 
 ### Create Server
-* As a logged in user, when I’m on any page
+* As a logged in user, I want to be able to create a server
+* When I’m on the `/new-server` page, when I click on the "Create a Server" button on the `/landing` page:
+  * (placeholder)
 * I expect to click on a “+” button displayed above my profile picture
 * I expect a pop up menu to come up displaying the option to “Add a Workspace”
 * I expect a modal to pop up with the option “Create a new workspace”
