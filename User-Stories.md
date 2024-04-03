@@ -54,14 +54,13 @@
 
 ### Delete Messages
 * As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
-* When I’m on the /channels/:channelId page
-* Any messages that I have sent will have an X icon as part of the tooltip when hovered over
-* When I hover over the X icon, a secondary tooltip will appear with the message of “Delete”
-* When I click the X icon, a modal pops up prompting me whether I’m sure I want to delete the message
-* When I select yes, the modal closes and immediately the message is deleted from the channel
-* So I can 
-* When I select no, the modal closes and the message remains unchanged
-* Other users should not be able to see any messages that I have deleted
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
+  * Any messages that I have sent will have a trash can icon as part of the tooltip when hovered over
+  * When I click the trash can icon, a modal pops up prompting me whether I’m sure I want to delete the message
+  * When I click "Confirm Delete" the modal closes and immediately the message is deleted from the channel
+    * (placeholder)
+  * When I move my mouse away from the trash can icon, the modal closes and the message remains unchanged
+  * Other users should not be able to see any messages that I have deleted
 
 ## Servers
 
