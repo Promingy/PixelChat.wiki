@@ -28,15 +28,18 @@
 
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-* By clicking on the "Change" link on the top of the `/landing` page or by clicking the user profile pic and then the Log out button at the bottom of the `/main/servers/:serverId` page's Outer Navbar :
+* By clicking on the "Change" link on the top of the `/landing` page or by clicking the user profile pic and then the Log out button at the bottom of the `/main/servers/:serverId` page's Outer Navbar:
   * I can log out of my account and be redirected to the `/` page.
     * So that I can easily log out to keep my information secure.
 
 ## Servers
 
 ### View Servers
-* As a logged in user, I expect to see my list of available servers on the left-hand side,
-* When I click on the workspace icon for the workspace I'm in I expect to see a drop down menu with all of the other workspaces that I'm apart of
+* As a logged in user, I want to be able to view all servers I have access to
+* When I'm on the `/landing`, `/join-server`, `/login` pages, the `/main/servers/:serverId` page's Outer Navbar, or by clicking on the "Join a Server" button on the `/landing` page:
+  * I expect to see my list of available servers
+* When I click on the server name button at the top of the `/main/servers/:serverId` page's Inner Navbar:
+  * I expect to see the server name, server description, and server image of the server I'm in
 
 ### Create Server
 * As a logged in user, when I’m on any page
@@ -56,7 +59,7 @@ Next button
 Next button
 * What’s your team working on right now? Answer becomes hyphenated channel name
 
-### Update
+### Update Server
 Logged in as owner
 * I expect to click on my server's name in the top left
 * i expect to see a drop down menu with a Settings & Administration Tab
