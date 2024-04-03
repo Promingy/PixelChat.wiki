@@ -32,36 +32,6 @@
   * I can log out of my account and be redirected to the `/` page.
     * So that I can easily log out to keep my information secure.
 
-## Messages
-
-### View Messages
-* As a logged in user, I want to be able to view all messages in any channels I have access to
-* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
-  * I can view 25 messages in the channel starting with the most recent
-    * (placeholder)
-  * I can scroll up to view more messages (older)
-    * (placeholder)
-
-### Create Messages
-* As a logged in user, I want to be able to submit a message to any channel I have access to
-* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
-  * I have access to a large text box, with text styling buttons
-    * The textbox has placeholder text “Message :channelName”
-    * In the bottom right of the text box, there is a submit button to send my message to the channel
-      * So I can share a message with everyone in the channel
-  * I can see messages I submit immediately in the channel, appearing at the bottom as most recent
-  * Other users should also (immediately) be able to see any messages I’ve posted
-
-### Delete Messages
-* As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
-* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
-  * Any messages that I have sent will have a trash can icon as part of the tooltip when hovered over
-  * When I click the trash can icon, a modal pops up prompting me whether I’m sure I want to delete the message
-  * When I click "Confirm Delete" the modal closes and immediately the message is deleted from the channel
-    * (placeholder)
-  * When I move my mouse away from the trash can icon, the modal closes and the message remains unchanged
-  * Other users should not be able to see any messages that I have deleted
-
 ## Servers
 
 ### View Servers
@@ -135,6 +105,36 @@ Submit button
 * When I'm on the /channels/:channelId page:
 * I can delete the channel
 * So that I can delete the channel that I don’t need anymore.
+
+## Messages
+
+### View Messages
+* As a logged in user, I want to be able to view all messages in any channels I have access to
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
+  * I can view 25 messages in the channel starting with the most recent
+    * (placeholder)
+  * I can scroll up to view more messages (older)
+    * (placeholder)
+
+### Create Messages
+* As a logged in user, I want to be able to submit a message to any channel I have access to
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
+  * I have access to a large text box, with text styling buttons
+    * The textbox has placeholder text “Message :channelName”
+    * In the bottom right of the text box, there is a submit button to send my message to the channel
+      * So I can share a message with everyone in the channel
+  * I can see messages I submit immediately in the channel, appearing at the bottom as most recent
+  * Other users should also (immediately) be able to see any messages I’ve posted
+
+### Delete Messages
+* As a logged in user, I should be able to delete any messages of which I am the owner, within any channels I have access to
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
+  * Any messages that I have sent will have a trash can icon as part of the tooltip when hovered over
+  * When I click the trash can icon, a modal pops up prompting me whether I’m sure I want to delete the message
+  * When I click "Confirm Delete" the modal closes and immediately the message is deleted from the channel
+    * (placeholder)
+  * When I move my mouse away from the trash can icon, the modal closes and the message remains unchanged
+  * Other users should not be able to see any messages that I have deleted
 
 ## Reactions
 
