@@ -50,7 +50,7 @@
     * Upload an icon for your server (optional)
     * Create a channel for your new server
     * Add a description for your new channel (optional)
-  * I would like the website to log me in upon successful completion of the server creation form.
+  * I expect to be navigated to the new Server Page (`/main/servers/:serverId`) upon successful completion of the server creation form.
     * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the server creation form:
     * I would like the website to inform me of the validations I failed to pass.
@@ -85,9 +85,13 @@
 
 ### Create Channels
 * As a server owner, I want to be able to create new channels in the server I own.
-* When I'm on the /main page:
-* I can create a new channel
-* So that I can make a new channel with name and description specified, and add members to it.
+* When I click on the "+" button displayed to the right of 'Channels' in the `/main/servers/:serverId/channels/:channelId` page's Inner Navbar and click "Create a Channel":
+  * I expect to be brought to a form asking the following:
+    * Channel Name
+    * Channel Description (optional)
+    * Channel Topic (optional)
+  * I expect to be navigated to the new Channel Page (`/main/servers/:serverId/channels/:channelId`) upon successful completion of the channel creation form.
+    * So that I can seamlessly access the site's functionality
 
 ### Update Channels
 * As a server owner, I want to be able to update the channels that I created.
