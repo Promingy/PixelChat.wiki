@@ -140,19 +140,21 @@
 
 ## Reactions
 
+### View Reactions
+* As a logged in user, I want to be able to view a sum of each Reaction on any given Message 
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page:
+  * I can see the sum of each Reaction that has already been added to a Message
+    * So that I can view and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Messages.
+
 ### Create Reactions
 * As a logged in user, I want to be able to post new reactions on any Message I am able to view
-* When I’m on the /channels/:channelId page:
-* I can hover over a Message and select “Add reaction…” to select from a popup list of Emojis and add a new Reaction
-* I can click an “Add reaction…” image populated to the right of all other Reactions on a particular message to select from a popup list of Emojis and add a new Reaction
-* I can click on a Message’s Reaction that I have not added to increase the total amount of that specific Reaction to the Message
-* So that I can express myself with my friends and colleagues
-
-### Viewing Reactions
-* As a logged in user, I want to be able to view a sum of each Reaction on any given Message as well as a detailed list of each User that contributed a Reaction
-* When I’m on the /channels/:channelId page:
-* I can hover my cursor over a Reaction that has already been added to a Message
-* So that I can view and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Messages.
+* When I hover over a Message in the `/main/servers/:serverId/channels/:channelId` page and click “😉”:
+  * I expect to see a popup list of Emojis 
+  * When I click on an emoji:
+    * I expect the emoji Reaction I selected to be added to the bottom of the Message
+* When I click on a Message’s Reaction that I have not already added to:
+  * I expect to increase the total amount of that specific Reaction to the Message
+    * So that I can express myself with my friends and colleagues
 
 ### Deleting Reactions
 * As a logged in user, I want to be able to remove my Reactions by clicking on the Reaction anywhere that Reaction on a Message appears.
