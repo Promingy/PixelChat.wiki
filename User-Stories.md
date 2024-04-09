@@ -76,18 +76,20 @@
 
 ## Channels
 
-### Viewing All Channels
-* As a logged-in user, I want to be able to view all public channels.
-* When I'm on the /main page:
-* I can view all the public channels.
-* So that I can see a list of all public channels and upon clicking a channel, the browser will navigate to the details of that channel.
+### View Channels
+* As a logged-in user, I want to be able to view all channels available in the server I'm in.
+* When I'm on the `/main/servers/:serverId` page's Inner Navbar:
+  * I can view all channels available in the server I'm in, including the channel I'm currently in (signified by the channel being bolded).
+  * When I click on the name of another channel:
+    * I expect to be navigated to that specific Channel page (`/main/servers/:serverId/channels/:channelId`)
 
 ### Create Channels
 * As a server owner, I want to be able to create new channels in the server I own.
 * When I'm on the /main page:
 * I can create a new channel
 * So that I can make a new channel with name and description specified, and add members to it.
-* Update Channels
+
+### Update Channels
 * As a server owner, I want to be able to update the channels that I created.
 * When I'm on the /channels/:channelId page:
 * I can update the channel
