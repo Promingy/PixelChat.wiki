@@ -84,7 +84,7 @@
     * I expect to be navigated to that specific Channel page (`/main/servers/:serverId/channels/:channelId`)
 
 ### Create Channels
-* As a server owner, I want to be able to create new channels in the server I own.
+* As a logged in user,, I want to be able to create new channels in the server I have created.
 * When I click on the "+" button displayed to the right of 'Channels' in the `/main/servers/:serverId/channels/:channelId` page's Inner Navbar and click "Create a Channel":
   * I expect to be brought to a form asking the following:
     * Channel Name
@@ -94,10 +94,13 @@
     * So that I can seamlessly access the site's functionality
 
 ### Update Channels
-* As a server owner, I want to be able to update the channels that I created.
-* When I'm on the /channels/:channelId page:
-* I can update the channel
-* So that I can update channel information, and manage the members of this channel.
+* As a logged in user,, I want to be able to update the channels that I have created.
+* When I click the name of my channel at the top of the `/main/servers/:serverId/channel/:channelId` page':
+  * I expect to see a pop up modal displaying the Channel topic and description
+  * When I click 'Edit' to the right of the channel attribute I want to update:
+    * I expect to see a input field asking what the new channel topic/description should be
+    * When I enter new data into the input field and click 'Save': 
+      * I expect to see the channel details updated
 
 ### Delete Channels
 * As a server owner, I want to be able to delete the channels that I created.
