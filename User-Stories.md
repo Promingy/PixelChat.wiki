@@ -14,9 +14,9 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the `/login` page or when I click the "Sign In With Email" Button on the `/` Page:
   * I would like to be able to enter my email and password on a clearly laid out form.
-  * I would like the website to log me in upon successful completion of the lob-up form.
+  * I would like the website to log me in upon successful completion of the login form.
     * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
+  * When I enter invalid data on the login form:
     * I would like the website to inform me of the validations I failed to pass.
       * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -43,23 +43,18 @@
 
 ### Create Server
 * As a logged in user, I want to be able to create a server
-* When I’m on the `/new-server` page, when I click on the "Create a Server" button on the `/landing` page:
-  * (placeholder)
-* I expect to click on a “+” button displayed above my profile picture
-* I expect a pop up menu to come up displaying the option to “Add a Workspace”
-* I expect a modal to pop up with the option “Create a new workspace”
-* When I click on Create a new workspace
-* I expect to be brought to a 4 page forum (one page per question) asking the following 
-* What’s the name of your company or team
-
-Next button
-* What’s your name? (preload username) & optional profile pic upload
-
-Next button
-* Who else is on the (company name) team? With a textarea allowing for multiple emails -> skip this step button which elicits a confirmation modal
-
-Next button
-* What’s your team working on right now? Answer becomes hyphenated channel name
+* When I’m on the `/new-server` page, when I click on the "Create a Server" button on the `/landing` page, or when I click on the "+" button displayed above my profile picture in the `/main/servers/:serverId` page's Outer Navbar and click "Create a Server":
+  * I expect to be brought to a form asking the following:
+    * What’s the name of your company or team?
+    * Describe your server (optional)
+    * Upload an icon for your server (optional)
+    * Create a channel for your new server
+    * Add a description for your new channel (optional)
+  * I would like the website to log me in upon successful completion of the server creation form.
+    * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the server creation form:
+    * I would like the website to inform me of the validations I failed to pass.
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Update Server
 Logged in as owner
