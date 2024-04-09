@@ -60,26 +60,19 @@
 * As a logged in user, I want to be able to update a server that I have created
 * When I click the name of my server at the top of the `/main/servers/:serverId` page's Inner Navbar:
   * I expect to see a pop up modal displaying the Server name, description, and image
-* When I click 'Edit' to the right of the server attribute I want to update:
-  * I expect to see a input field asking what the new Server name/description/image should be
-* When I enter new data into the input field and click 'Save': 
-  * I expect to see the server details updated
+  * When I click 'Edit' to the right of the server attribute I want to update:
+    * I expect to see a input field asking what the new Server name/description/image should be
+    * When I enter new data into the input field and click 'Save': 
+      * I expect to see the server details updated
 
-### Delete
-Logged in as the owner
-* I expect to click on my server's name in the top left
-* I expect to see a drop down menu with a Settings & Administration section
-* When hovering on Settings & Administration I expect to see another drop down menu containing
-* When I click on Workspace settings I expect to be brought to /admin/settings
-* In the list of settings I expect to see Delete workspace at the bottom of the list of settings
-* When I click the button I expect to be brought to a confirmation page
-* I expect the confirmation page to have a checkbox and a password confirmation
-* I expect the 'Yes, delete my workspace' button to be greyed out if I have not provided a my password and checked the box
-
-Submit button
-* Upon creation of server
-* I expect to be brought to my main channel /main/:mainChannelId
-* I expect sidebar to be populated with server information
+### Delete Server
+* As a logged in user, I want to be able to delete a server that I have created
+* When I click the name of my server at the top of the `/main/servers/:serverId` page's Inner Navbar:
+  * I expect to see a pop up modal displaying the Server name, description, and image
+  * When I click 'Delete server' at the bottom of the pop up modal:
+    * I expect to see another pop up modal asking to confirm the server deletion.
+    * When I click 'Confirm Delete':
+      * I expect to be navigated to the `/landing` page with my server no longer being available in the 'Open a server' list
 
 ## Channels
 
