@@ -103,10 +103,13 @@
       * I expect to see the channel details updated
 
 ### Delete Channels
-* As a server owner, I want to be able to delete the channels that I created.
-* When I'm on the /channels/:channelId page:
-* I can delete the channel
-* So that I can delete the channel that I don’t need anymore.
+* As a logged in user, I want to be able to delete a channel that I have created
+* When I click the name of my channel at the top of the `/main/servers/:serverId/channel/:channelId` page':
+  * I expect to see a pop up modal displaying the Channel topic and description
+  * When I click the 'Settings' tab and the 'Delete this channel' button at the bottom of the pop up modal:
+    * I expect to see another pop up modal asking to confirm the channel deletion.
+    * When I click 'Confirm Delete':
+      * I expect to be navigated to another available Channel page in my Server
 
 ## Messages
 
@@ -114,9 +117,7 @@
 * As a logged in user, I want to be able to view all messages in any channels I have access to
 * When I’m on the `/main/servers/:serverId/channels/:channelId` page:
   * I can view 25 messages in the channel starting with the most recent
-    * (placeholder)
   * I can scroll up to view more messages (older)
-    * (placeholder)
 
 ### Create Messages
 * As a logged in user, I want to be able to submit a message to any channel I have access to
@@ -134,7 +135,6 @@
   * Any messages that I have sent will have a trash can icon as part of the tooltip when hovered over
   * When I click the trash can icon, a modal pops up prompting me whether I’m sure I want to delete the message
   * When I click "Confirm Delete" the modal closes and immediately the message is deleted from the channel
-    * (placeholder)
   * When I move my mouse away from the trash can icon, the modal closes and the message remains unchanged
   * Other users should not be able to see any messages that I have deleted
 
