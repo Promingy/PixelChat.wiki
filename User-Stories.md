@@ -57,13 +57,13 @@
       * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Update Server
-Logged in as owner
-* I expect to click on my server's name in the top left
-* i expect to see a drop down menu with a Settings & Administration Tab
-* when I hover on the Settings & Administration tab I expect to see another drop down with a Edit workspace details tab
-* When I click Edit Workspace details I expect a modal to pop up
-* I expect to see a input field asking what the new Workspace name should be
-* When enter a new name and click save I expect to see the server name updated
+* As a logged in user, I want to be able to update a server that I have created
+* When I click the name of my server at the top of the `/main/servers/:serverId` page's Inner Navbar:
+  * I expect to see a pop up modal displaying the Server name, description, and image
+* When I click 'Edit' to the right of the server attribute I want to update:
+  * I expect to see a input field asking what the new Server name/description/image should be
+* When I enter new data into the input field and click 'Save': 
+  * I expect to see the server details updated
 
 ### Delete
 Logged in as the owner
