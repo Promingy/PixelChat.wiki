@@ -156,8 +156,8 @@
   * I expect to increase the total amount of that specific Reaction to the Message
     * So that I can express myself with my friends and colleagues
 
-### Deleting Reactions
+### Delete Reactions
 * As a logged in user, I want to be able to remove my Reactions by clicking on the Reaction anywhere that Reaction on a Message appears.
-* When I’m on the /channels/:channelId page:
-* I can click on a Reaction I have previously added to a Message
-* So that when I realize I don’t like how I publicly reacted to something, I can easily remove it.
+* When I’m on the `/main/servers/:serverId/channels/:channelId` page and click on a Reaction I have previously added to a Message:
+  * I expect the count for that specific Reaction to either decrease by 1 or be removed altogether from the Message (if the Reaction count was 1 prior to deletion)
+    * So that when I realize I don’t like how I publicly reacted to something, I can easily remove it.
